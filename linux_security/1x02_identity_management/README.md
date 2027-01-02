@@ -7,3 +7,4 @@ Bash scripts for auditing and hardening Linux accounts.
 - `2-audit_groups.sh`: lists standard users in dangerous groups.
 - `3-harden_ssh.sh`: hardens the SSH server configuration.
 - `4-pw_policy.sh`: enforces password complexity through PAM.
+- `5-audit_crypto.sh`: lists accounts with MD5 password hashes.
